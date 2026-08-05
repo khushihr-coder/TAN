@@ -1,0 +1,7 @@
+Mean error: 388.25 m
+Median error: 390.70 m
+95th percentile: 428.71 m
+Maximum error: 478.51 m
+Minimum error: 322.81 m
+Standard deviation: 31.67 m
+Target accuracy achieved (<100m): No

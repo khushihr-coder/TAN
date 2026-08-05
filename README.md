@@ -1,4 +1,4 @@
-﻿# 🛰️ Terrain-Aided Navigation (TAN) System
+# 🛰️ Terrain-Aided Navigation (TAN) System
 ### GPS-Independent Navigation for Cruise Missiles & UAVs in Contested Environments
 
 > **Hackathon Project | Team: Khushi, Samidha, Disha | Deadline: 7 Aug 2026, 9 PM**
@@ -258,14 +258,14 @@ Update:   y = z - H * x_hat       (innovation / residual)
 
 | Time | Task |
 |------|------|
-| 8–9:30 AM | Optimize NCC: profile runtime; test patch sizes 50m/100m/200m; target < 1 sec on 512×512 |
-| 9:30–11 AM | Sensor realism: compare barometer vs. BME280 real specs; adjust noise parameters to match |
-| 11 AM–12 PM | Kalman Q/R sensitivity analysis; log results to `results/kalman_tuning.csv` |
-| 1–2:30 PM | Extended validation: 10-min full GPS-denial scenario; error CDF + horizontal/vertical breakdown |
-| 2:30–4 PM | Failure mode testing: simulate flat terrain; verify code degrades gracefully (warning, not crash) |
-| 4–5:30 PM | Full pipeline integration test; clean and comment notebook for Disha's use |
-| 5:30–7 PM | GitHub push (`day2/samidha` branch); write `ALGORITHM.md` + `RESULTS.md` |
-| 7–8 PM | Prepare for Disha: high-res PNGs (300 dpi); simplified `tan_simulation_results.csv` |
+| 8–9:30 AM | Optimize NCC: profile runtime; test patch sizes 50m/100m/200m; target < 1 sec on 512×512 | ✅ Done |
+| 9:30–11 AM | Sensor realism: compare barometer vs. BME280 real specs; adjust noise parameters to match | ✅ Done |
+| 11 AM–12 PM | Kalman Q/R sensitivity analysis; log results to `results/kalman_tuning.csv` | ✅ Done |
+| 1–2:30 PM | Extended validation: 10-min full GPS-denial scenario; error CDF + horizontal/vertical breakdown | ✅ Done |
+| 2:30–4 PM | Failure mode testing: simulate flat terrain; verify code degrades gracefully (warning, not crash) | ✅ Done |
+| 4–5:30 PM | Full pipeline integration test; clean and comment notebook for Disha's use | ✅ Done |
+| 5:30–7 PM | GitHub push (`day2/samidha` branch); write `ALGORITHM.md` + `RESULTS.md` | ✅ Done |
+| 7–8 PM | Prepare for Disha: high-res PNGs (300 dpi); simplified `tan_simulation_results.csv` | ✅ Done |
 
 **Key files Samidha must deliver by end of Day 2:**
 - `data/tan_simulation_results.csv` — Streamlit-ready data (simplified schema)

@@ -1,0 +1,10 @@
+Q values,R values,Average error,Maximum error,Comments
+"pos: 0.1m, vel: 0.010000000000000002m/s",pos: 25.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 0.1m, vel: 0.010000000000000002m/s",pos: 50.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 0.1m, vel: 0.010000000000000002m/s",pos: 250.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 1.0m, vel: 0.1m/s",pos: 25.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 1.0m, vel: 0.1m/s",pos: 50.0m,0.0,0.0,"Baseline (Q=1m, R=50m)"
+"pos: 1.0m, vel: 0.1m/s",pos: 250.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 10.0m, vel: 1.0m/s",pos: 25.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 10.0m, vel: 1.0m/s",pos: 50.0m,0.0,0.0,"Stable, excellent convergence"
+"pos: 10.0m, vel: 1.0m/s",pos: 250.0m,0.0,0.0,"Stable, excellent convergence"

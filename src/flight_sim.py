@@ -106,7 +106,7 @@ def simulate_flight(
 
     # Start near the western edge of the map (centred vertically)
     start_lat = (lat_min + lat_max) / 2.0
-    start_lon = lon_min + 0.02 * lon_range          # 2% from western edge
+    start_lon = lon_min + 0.1 * lon_range          # 10% from western edge
 
     n_steps = int(flight_duration / dt)
     timestamps = np.arange(n_steps, dtype=float) * dt

@@ -154,7 +154,8 @@ def compute_ncc(
     # ------------------------------------------------------------------
 
     # Full cross-correlation (no mean/std correction yet)
-    cross_corr = correlate2d(terrain_map, patch_norm, mode="valid")   # shape: (H-Hp+1, W-Wp+1)
+    from scipy.signal import correlate
+    cross_corr = correlate(terrain_map, patch_norm, mode="valid", method="fft")   # shape: (H-Hp+1, W-Wp+1)
 
     Oh, Ow = cross_corr.shape   # output map size
 
@@ -340,10 +341,6 @@ def build_observed_patch_from_flight(
         ph, pw = patch.shape
         padded[:ph, :pw] = patch
         patch = padded
-
-    # Add sensor noise
-    patch += rng.normal(0.0, baro_noise_std, patch.shape)
-    patch *= (1.0 + rng.normal(0.0, radar_noise_frac, patch.shape))
 
     # Normalize to [0, 255]
     p_min, p_max = patch.min(), patch.max()

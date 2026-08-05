@@ -1,0 +1,12 @@
+# NCC Performance Benchmark
+
+## Benchmark Table
+
+| Patch Size | Avg Runtime (s) | Peak Mem (MB) | Best NCC Score | Windows Evaluated |
+|------------|-----------------|---------------|----------------|-------------------|
+| 50x50 | 0.0505 | 22.40 | 0.9826 | 214369 |
+| 100x100 | 0.0403 | 19.11 | 0.9976 | 170569 |
+| 200x200 | 0.0361 | 16.91 | 0.9984 | 97969 |
+
+## Conclusion
+The current `compute_ncc()` implementation utilizes `scipy.signal.correlate2d` combined with an integral image trick for fast local normalization. The maximum average runtime observed across tested sizes was 0.0505 seconds, which is well below the 1.0 second threshold requirement. Therefore, the implementation is already sufficiently fast and does not require further optimization or rewriting. Memory usage is well bounded, and the number of evaluated windows scales with the map size rather than the patch size, making this approach highly scalable.

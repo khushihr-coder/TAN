@@ -162,21 +162,14 @@ def _synthetic_swiss_alps(shape: tuple = (500, 600)) -> tuple:
 
     # Valleys
     valleys = -800 * np.exp(-((XX - 0.2)**2 + (YY - 0.2)**2) / 0.04)
-
-    # Mid-frequency terrain texture
-    freq = 12
-    texture = (
-        150 * np.sin(freq * XX) * np.cos(freq * YY)
-        + 80  * np.cos(freq * 1.3 * XX + 0.5) * np.sin(freq * 0.7 * YY)
-    )
-
     # High-frequency roughness
     roughness = rng.normal(0, 30, (H, W))
 
     # Base elevation (Swiss lowland ≈ 400 m, Alps ≈ 800-4000 m)
     base = 400.0
 
-    terrain = base + ridge + peaks + valleys + texture + roughness
+    # Removing periodic texture to prevent false NCC matches
+    terrain = base + ridge + peaks + valleys + roughness
 
     # Clamp to realistic elevations
     terrain = np.clip(terrain, 200.0, 4800.0)
@@ -198,7 +191,7 @@ def _save_synthetic_geotiff(array: np.ndarray, path: Path, lat_bounds: tuple, lo
         from rasterio.transform import from_bounds
         H, W = array.shape
         transform = from_bounds(
-            lat_bounds[0], lon_bounds[0], lat_bounds[1], lon_bounds[1], W, H
+            lon_bounds[0], lat_bounds[0], lon_bounds[1], lat_bounds[1], W, H
         )
         profile = {
             "driver": "GTiff",
