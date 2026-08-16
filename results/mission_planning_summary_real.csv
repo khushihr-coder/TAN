@@ -1,0 +1,6 @@
+category,name,source,availability_pct,usable_pct,mean_ncc_max,n_samples,mean_elevation_m,elevation_std_m,usable_dist_m,loc_error_median_m,loc_error_p95_m
+terrain_type,mountains,real_geotiff,100.0,100.0,0.9956438101801183,10,2072.8425540123458,853.5703150002792,100.0,61.864999999999995,75.09
+terrain_type,plains,real_geotiff,0.0,0.0,0.08906327903036404,15,222.39888549382715,4.372345225416409,100.0,,
+path,offset_south,real_geotiff,61.34587099288037,61.34587099288037,,250,,412.42527990392324,100.0,,
+path,offset_north,real_geotiff,61.20138948717524,61.20138948717524,,250,,410.83319066632646,100.0,,
+path,straight,real_geotiff,60.6209938570601,60.6209938570601,,250,,408.79792470749527,100.0,,
